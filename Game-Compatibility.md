@@ -1,4 +1,4 @@
-| Game Title                        | Compatability       | Notes |
+| Game Title                        | Compatibility       | Notes |
 | --------------------------------- | ------------------- | ----- |
 | Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game reject's save file |
 | Forza Horizon 5                   | 🟩 Compatible      |       |
