@@ -2,7 +2,7 @@ This is a list of games that have been tested. If it is not on this list it may 
 
 | Game Title                        | Compatibility       | Notes |
 | --------------------------------- | ------------------- | ----- |
-| Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game reject's save file |
+| Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game rejects save file |
 | Forza Horizon 5                   | 🟩 Compatible      |       |
 | Marvel's Guardians of the Galaxy  | 🟩 Compatible      |       |
 | Ori and the Blind Forest          | 🟩 Compatible      |       |
