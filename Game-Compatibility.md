@@ -7,4 +7,5 @@ This is a list of games that have been tested. If it is not on this list it may 
 | Life is Strange: True Colors      | 🟩 Compatible      |       |
 | Marvel's Guardians of the Galaxy  | 🟩 Compatible      |       |
 | Ori and the Blind Forest          | 🟩 Compatible      |       |
+| Persona 5 Royal                   | 🟩 Compatible      |       |
 | Two Point Hospital                | 🟩 Compatible      |       |
