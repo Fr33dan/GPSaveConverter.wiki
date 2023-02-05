@@ -3,7 +3,7 @@ This is a list of games that have been tested. If it is not on this list it may 
 | Game Title                        | Compatibility       | Notes |
 | --------------------------------- | ------------------- | ----- |
 | Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game rejects save file |
-| Forza Horizon 5                   | 🟩 Compatible      |       |
+| Forza Horizon 5                   | 🟩 Compatible      | Only the base profile works, liveries and garages can be transfered but are rejected by the game on load |
 | High on Life                      | 🟩 Compatible      |       |
 | Life is Strange: True Colors      | 🟩 Compatible      |       |
 | Marvel's Guardians of the Galaxy  | 🟩 Compatible      |       |
