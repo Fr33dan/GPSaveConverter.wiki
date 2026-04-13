@@ -101,4 +101,14 @@ We will need slightly different patterns/substitutions since the Xbox blob name 
 | Container Name 2    |                                   |
 | Named Regex Group 0 | `(?<FileSlot>[0-9](_bkup[0-9]\|))`  |
 
+## Extra substitution tokens for file translations
+
+In addition, two built-in tokens are available that don't require a named group:
+
+| Token | Description |
+|---|---|
+| `${XboxProfileID}` | Your Xbox profile ID in the hex format Xbox uses internally |
+| `${XboxProfileID_Int}` | Your Xbox profile ID converted to a plain decimal number |
+
+These are only needed for games that embed the user's Xbox ID directly in the save filename or container name, which is uncommon.
 
