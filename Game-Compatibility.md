@@ -15,12 +15,18 @@ This is a list of games that have been tested. If it is not on this list it may 
 
 | Game Title                        | Compatibility       | Notes |
 | --------------------------------- | ------------------- | ----- |
+| A Plague Tale: Requiem            | 🟥 Not Compatible  | Files transfer correctly, but the game reports them as corrupt ([#166](https://github.com/Fr33dan/GPSaveConverter/pull/166)) |
+| Dragon Ball Xenoverse 2           | 🟥 Not Compatible  | Transfers correctly in both directions, but the game reports the save as corrupt ([#155](https://github.com/Fr33dan/GPSaveConverter/issues/155), [#184](https://github.com/Fr33dan/GPSaveConverter/issues/184)) |
 | Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game rejects save file |
 | Forza Horizon 5                   | 🟩 Compatible      | Only the base profile works, liveries and garages can be transfered but are rejected by the game on load |
 | High on Life                      | 🟩 Compatible      |       |
 | Life is Strange: True Colors      | 🟩 Compatible      |       |
 | Marvel's Guardians of the Galaxy  | 🟩 Compatible      |       |
 | Ori and the Blind Forest          | 🟩 Compatible      |       |
+| Persona 3 Portable                | 🟩 Compatible      | Copy each `.BIN` file together with its `.BINslot` file ([#48](https://github.com/Fr33dan/GPSaveConverter/issues/48)) |
+| Persona 3 Reload                  | 🟥 Not Compatible  | Steam saves copied to Game Pass show up as empty slots ([#165](https://github.com/Fr33dan/GPSaveConverter/issues/165)) |
 | Persona 5 Royal                   | 🟩 Compatible      |       |
+| Resonance: A Plague Tale Legacy   | 🟥 Not Compatible  | The Xbox version discards a copied Steam save and starts a new one ([#182](https://github.com/Fr33dan/GPSaveConverter/issues/182)) |
+| TerraTech Legion                  | 🟩 Compatible      | Reported working by the contributor of its translation ([#179](https://github.com/Fr33dan/GPSaveConverter/pull/179)) |
 | The Riftbreakers                  | 🟩 Compatible      |       |
 | Two Point Hospital                | 🟩 Compatible      |       |
