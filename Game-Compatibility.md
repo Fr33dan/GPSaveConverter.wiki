@@ -27,6 +27,7 @@ This is a list of games that have been tested. If it is not on this list it may 
 | Persona 3 Reload                  | 🟥 Not Compatible  | Steam saves copied to Game Pass show up as empty slots ([#165](https://github.com/Fr33dan/GPSaveConverter/issues/165)) |
 | Persona 5 Royal                   | 🟩 Compatible      |       |
 | Resonance: A Plague Tale Legacy   | 🟥 Not Compatible  | The Xbox version discards a copied Steam save and starts a new one ([#182](https://github.com/Fr33dan/GPSaveConverter/issues/182)) |
+| Teenage Mutant Ninja Turtles: Shredder's Revenge | 🟥 Not Compatible  | Game Pass to Steam: the file lands in the right place, but the Steam version reports the save as corrupt ([#183](https://github.com/Fr33dan/GPSaveConverter/issues/183)) |
 | TerraTech Legion                  | 🟩 Compatible      | Reported working by the contributor of its translation ([#179](https://github.com/Fr33dan/GPSaveConverter/pull/179)) |
 | The Riftbreakers                  | 🟩 Compatible      |       |
 | Two Point Hospital                | 🟩 Compatible      |       |
