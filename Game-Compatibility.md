@@ -30,4 +30,5 @@ This is a list of games that have been tested. If it is not on this list it may 
 | Teenage Mutant Ninja Turtles: Shredder's Revenge | 🟥 Not Compatible  | Game Pass to Steam: the file lands in the right place, but the Steam version reports the save as corrupt ([#183](https://github.com/Fr33dan/GPSaveConverter/issues/183)) |
 | TerraTech Legion                  | 🟩 Compatible      | Reported working by the contributor of its translation ([#179](https://github.com/Fr33dan/GPSaveConverter/pull/179)) |
 | The Riftbreakers                  | 🟩 Compatible      |       |
+| Tunic                             | 🟥 Not Compatible  | The Game Pass version keeps every save slot in one blob and the Steam version keeps one file per slot, so the files do not correspond ([#6](https://github.com/Fr33dan/GPSaveConverter/issues/6)) |
 | Two Point Hospital                | 🟩 Compatible      |       |
