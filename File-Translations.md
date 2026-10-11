@@ -6,7 +6,9 @@ A basic understanding of Regular Expressions (Regex) is required to configure fi
 
 # Xbox Structure overview
 
-Xbox save files are stored in collections of files called containers. Each container has 2 names, both of which are displayed and used for file translation. Many games use a single container (Ori and the Blind Forest), other games use a seperate container per saved file (Marvel's Guardians of the Galaxy), and others use a more complex structure with multiple containers each containing related ingame save information (Forza Horizon 5). _**Versions up to v.0.4.12 cannot create a container: to import a file into the Xbox ecosystem with them, the container it belongs in must already exist. Newer versions ask whether to create it. For that, the container names in the translation have to spell out one name, as in the examples below.**_
+Xbox save files are stored in collections of files called containers. Each container has 2 names, both of which are displayed and used for file translation. Many games use a single container (Ori and the Blind Forest), other games use a seperate container per saved file (Marvel's Guardians of the Galaxy), and others use a more complex structure with multiple containers each containing related ingame save information (Forza Horizon 5). _**Versions up to v.0.4.12 cannot create a container: to import a file into the Xbox ecosystem with them, the container it belongs in must already exist. From v.0.4.13 the tool asks whether to create it. For that, the container names in the translation have to spell out one name, as in the examples below.**_
+
+A translation that someone asked for can be tried before it is part of the tool: see "If your game has no translation" on the [[Home]] page.
 
 How containers are stored on disk is described on the [[Xbox Save Format]] page.
 
