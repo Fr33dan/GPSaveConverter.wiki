@@ -16,10 +16,12 @@ This is a list of games that have been tested. If it is not on this list it may 
 | Game Title                        | Compatibility       | Notes |
 | --------------------------------- | ------------------- | ----- |
 | A Plague Tale: Requiem            | 🟥 Not Compatible  | Files transfer correctly, but the game reports them as corrupt ([#166](https://github.com/Fr33dan/GPSaveConverter/pull/166)) |
+| Abiotic Factor                    | 🟥 Not Compatible  | Game Pass to a dedicated server: the Game Pass version keeps a whole world in one blob and the server keeps it as a folder of files, so the files do not correspond ([#143](https://github.com/Fr33dan/GPSaveConverter/issues/143), [#141](https://github.com/Fr33dan/GPSaveConverter/issues/141)) |
 | Dragon Ball Xenoverse 2           | 🟥 Not Compatible  | Transfers correctly in both directions, but the game reports the save as corrupt ([#155](https://github.com/Fr33dan/GPSaveConverter/issues/155), [#184](https://github.com/Fr33dan/GPSaveConverter/issues/184)) |
 | Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game rejects save file |
 | Forza Horizon 5                   | 🟩 Compatible      | Only the base profile works, liveries and garages can be transfered but are rejected by the game on load. From v.0.4.13, copying to Xbox can ask **Create Xbox containers?** for each livery or tune the Xbox save lacks: answer No, or try a single one first |
 | High on Life                      | 🟩 Compatible      |       |
+| Kunitsu-Gami: Path of the Goddess | 🟥 Not Compatible  | Game Pass to Steam: the files land under the right names, and the Steam version reports "Failed to load system saved data" ([#156](https://github.com/Fr33dan/GPSaveConverter/issues/156)) |
 | Life is Strange: True Colors      | 🟩 Compatible      |       |
 | Marvel's Guardians of the Galaxy  | 🟩 Compatible      |       |
 | Ori and the Blind Forest          | 🟩 Compatible      |       |
@@ -29,6 +31,7 @@ This is a list of games that have been tested. If it is not on this list it may 
 | Resonance: A Plague Tale Legacy   | 🟥 Not Compatible  | The Xbox version discards a copied Steam save and starts a new one ([#182](https://github.com/Fr33dan/GPSaveConverter/issues/182)) |
 | Teenage Mutant Ninja Turtles: Shredder's Revenge | 🟥 Not Compatible  | Game Pass to Steam: the file lands in the right place, but the Steam version does not load it and starts a new game ([#183](https://github.com/Fr33dan/GPSaveConverter/issues/183)) |
 | TerraTech Legion                  | 🟩 Compatible      | Reported working by the contributor of its translation ([#179](https://github.com/Fr33dan/GPSaveConverter/pull/179)) |
+| The Outer Worlds: Spacer's Choice Edition | 🟥 Not Compatible  | The save data is `SaveGame.dat` on Steam and Epic and `SavedState.dat` in the Microsoft Store version, and the two files do not begin the same way ([#154](https://github.com/Fr33dan/GPSaveConverter/issues/154), [#174](https://github.com/Fr33dan/GPSaveConverter/issues/174)) |
 | The Riftbreakers                  | 🟩 Compatible      |       |
 | Tunic                             | 🟥 Not Compatible  | The Game Pass version keeps every save slot in one blob and the Steam version keeps one file per slot, so the files do not correspond ([#6](https://github.com/Fr33dan/GPSaveConverter/issues/6)) |
 | Two Point Hospital                | 🟩 Compatible      |       |
