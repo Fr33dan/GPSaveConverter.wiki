@@ -59,7 +59,7 @@ This is a list of games that have been tested, or have a translation waiting to 
 | Ori and the Blind Forest          | 🟩 Compatible      |       |
 | Persona 3 Portable                | 🟩 Compatible      | Copy each `.BIN` file together with its `.BINslot` file ([#48](https://github.com/Fr33dan/GPSaveConverter/issues/48)). A translation that covers both is being tested ([#168](https://github.com/Fr33dan/GPSaveConverter/issues/168)) |
 | Persona 3 Reload                  | 🟥 Not Compatible  | Steam saves copied to Game Pass show up as empty slots ([#165](https://github.com/Fr33dan/GPSaveConverter/issues/165)) |
-| Persona 4 Golden                  | 🟩 Compatible      | Copy each `.bin` file together with its `.binslot` file. A user reports that the translation they posted worked ([#37](https://github.com/Fr33dan/GPSaveConverter/issues/37)) |
+| Persona 4 Golden                  | 🟩 Compatible      | Copy each `.bin` file together with its `.binslot` file. A user reports that the translation they posted worked, and it is built into the tool ([#37](https://github.com/Fr33dan/GPSaveConverter/issues/37)) |
 | Persona 5 Royal                   | 🟩 Compatible      |       |
 | PlateUp!                          | 🟥 Not Compatible  | The Game Pass version keeps the whole save in one blob and the Steam version as a folder of many files, so the files do not correspond ([#81](https://github.com/Fr33dan/GPSaveConverter/issues/81)) |
 | Resident Evil 2                   | 🟥 Not Compatible  | A Steam save is one file and a Game Pass save is a container of several blobs with numbers for names, so the files do not correspond ([#96](https://github.com/Fr33dan/GPSaveConverter/issues/96), [#163](https://github.com/Fr33dan/GPSaveConverter/issues/163)) |
