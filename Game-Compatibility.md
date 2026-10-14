@@ -17,13 +17,17 @@ This is a list of games that have been tested. If it is not on this list it may 
 | --------------------------------- | ------------------- | ----- |
 | A Plague Tale: Requiem            | 🟥 Not Compatible  | Files transfer correctly, but the game reports them as corrupt ([#166](https://github.com/Fr33dan/GPSaveConverter/pull/166)) |
 | Abiotic Factor                    | 🟥 Not Compatible  | Game Pass to a dedicated server: the Game Pass version keeps a whole world in one blob and the server keeps it as a folder of files, so the files do not correspond ([#143](https://github.com/Fr33dan/GPSaveConverter/issues/143), [#141](https://github.com/Fr33dan/GPSaveConverter/issues/141)) |
+| Avowed                            | 🟥 Not Compatible  | A Steam save is one file and a Game Pass save is a container of three blobs (`MetaData`, `SaveGame`, `Screenshot`). A Steam file put in place of `SaveGame` crashes the game ([#119](https://github.com/Fr33dan/GPSaveConverter/issues/119)). A user reports bringing Steam saves to Game Pass through the Battle.net version and Xbox cloud saves |
+| DOOM Eternal                      | 🟥 Not Compatible  | Game Pass to Steam: the game finds the copied profile and save slot, and reports both as corrupt ([#120](https://github.com/Fr33dan/GPSaveConverter/issues/120)) |
 | Dragon Ball Xenoverse 2           | 🟥 Not Compatible  | Transfers correctly in both directions, but the game reports the save as corrupt ([#155](https://github.com/Fr33dan/GPSaveConverter/issues/155), [#184](https://github.com/Fr33dan/GPSaveConverter/issues/184)) |
+| Final Fantasy XVI                 | 🟥 Not Compatible  | The Steam version keeps each save inside a PNG picture, the Game Pass version as a block of data with no picture, so the files do not correspond ([#134](https://github.com/Fr33dan/GPSaveConverter/issues/134)) |
 | Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game rejects save file |
 | Forza Horizon 5                   | 🟩 Compatible      | Only the base profile works, liveries and garages can be transfered but are rejected by the game on load. From v.0.4.13, copying to Xbox can ask **Create Xbox containers?** for each livery or tune the Xbox save lacks: answer No, or try a single one first |
 | High on Life                      | 🟩 Compatible      |       |
 | Kunitsu-Gami: Path of the Goddess | 🟥 Not Compatible  | Game Pass to Steam: the files land under the right names, and the Steam version reports "Failed to load system saved data" ([#156](https://github.com/Fr33dan/GPSaveConverter/issues/156)) |
 | Life is Strange: True Colors      | 🟩 Compatible      |       |
 | Marvel's Guardians of the Galaxy  | 🟩 Compatible      |       |
+| Monster Hunter Rise               | 🟥 Not Compatible  | The files land under the right names, and the game hangs on loading or treats the save as corrupt ([#34](https://github.com/Fr33dan/GPSaveConverter/issues/34)) |
 | Ori and the Blind Forest          | 🟩 Compatible      |       |
 | Persona 3 Portable                | 🟩 Compatible      | Copy each `.BIN` file together with its `.BINslot` file ([#48](https://github.com/Fr33dan/GPSaveConverter/issues/48)) |
 | Persona 3 Reload                  | 🟥 Not Compatible  | Steam saves copied to Game Pass show up as empty slots ([#165](https://github.com/Fr33dan/GPSaveConverter/issues/165)) |
