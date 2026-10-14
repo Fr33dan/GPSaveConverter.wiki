@@ -35,7 +35,7 @@ This is a list of games that have been tested, or have a translation waiting to 
 | Final Fantasy XVI                 | 🟨 With extra steps | Steam to Game Pass: the Steam version keeps each save inside a PNG picture and the Game Pass version as a block of data, so the save has to be converted first. A user reports that a save converted with [FF16Tools](https://github.com/Nenkai/FF16Tools) and then copied across was recognised by the Xbox version ([#134](https://github.com/Fr33dan/GPSaveConverter/issues/134)) |
 | Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game rejects save file |
 | Forza Horizon 5                   | 🟩 Compatible      | Only the base profile works, liveries and garages can be transfered but are rejected by the game on load. From v.0.4.13, copying to Xbox can ask **Create Xbox containers?** for each livery or tune the Xbox save lacks: answer No, or try a single one first |
-| Gears 5                           | 🟦 Being tested    | Two users report using the translation from the thread; whether the game loaded the save is not confirmed yet ([#124](https://github.com/Fr33dan/GPSaveConverter/issues/124)) |
+| Gears 5                           | 🟩 Compatible      | Two users report the translation from the thread worked. It is being tested in the tool ([#124](https://github.com/Fr33dan/GPSaveConverter/issues/124)) |
 | Generation Zero                   | 🟦 Being tested    | [#144](https://github.com/Fr33dan/GPSaveConverter/issues/144) |
 | Hellblade: Senua's Sacrifice      | 🟦 Being tested    | The translation is the profile a user posted in [#148](https://github.com/Fr33dan/GPSaveConverter/issues/148) |
 | High on Life                      | 🟩 Compatible      |       |
