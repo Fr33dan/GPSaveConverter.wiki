@@ -13,6 +13,12 @@ There is no general fix for this. The save formats are controlled entirely by th
 
 This is a list of games that have been tested. If it is not on this list it may need [file translations](https://github.com/Fr33dan/GPSaveConverter/wiki/File-Translations) created for that game to be tested.
 
+| Status | What it means |
+| ------ | ------------- |
+| 🟩 Compatible | The tool moves the save and the game loads it. The notes may say which files to take. |
+| 🟨 With extra steps | The game accepted the save only after a step this tool does not do, such as converting the file or editing it by hand. Someone reported it working, and the steps are in the linked issue. Nobody maintaining the tool has tried them, so back up your saves first. |
+| 🟥 Not Compatible | The files land in the right place and the game rejects them, and nobody has found a way round it. |
+
 | Game Title                        | Compatibility       | Notes |
 | --------------------------------- | ------------------- | ----- |
 | A Plague Tale: Requiem            | 🟥 Not Compatible  | Files transfer correctly, but the game reports them as corrupt ([#166](https://github.com/Fr33dan/GPSaveConverter/pull/166)) |
@@ -21,7 +27,7 @@ This is a list of games that have been tested. If it is not on this list it may 
 | DOOM Eternal                      | 🟥 Not Compatible  | Game Pass to Steam: the game finds the copied profile and save slot, and reports both as corrupt ([#120](https://github.com/Fr33dan/GPSaveConverter/issues/120)) |
 | Dragon Ball Xenoverse 2           | 🟥 Not Compatible  | Transfers correctly in both directions, but the game reports the save as corrupt ([#155](https://github.com/Fr33dan/GPSaveConverter/issues/155), [#184](https://github.com/Fr33dan/GPSaveConverter/issues/184)) |
 | Eiyuden Chronicle: Hundred Heroes | 🟥 Not Compatible  | The Game Pass version writes its save as plain text and the Steam version as binary files that look encrypted. A correctly mapped save was called corrupt and deleted ([#93](https://github.com/Fr33dan/GPSaveConverter/issues/93), [#97](https://github.com/Fr33dan/GPSaveConverter/issues/97)) |
-| Final Fantasy XVI                 | 🟥 Not Compatible  | The Steam version keeps each save inside a PNG picture, the Game Pass version as a block of data with no picture, so the files do not correspond ([#134](https://github.com/Fr33dan/GPSaveConverter/issues/134)). A user reports that a Steam save converted first with [FF16Tools](https://github.com/Nenkai/FF16Tools) was recognised by the Xbox version |
+| Final Fantasy XVI                 | 🟨 With extra steps | Steam to Game Pass: the Steam version keeps each save inside a PNG picture and the Game Pass version as a block of data, so the save has to be converted first. A user reports that a save converted with [FF16Tools](https://github.com/Nenkai/FF16Tools) and then copied across was recognised by the Xbox version ([#134](https://github.com/Fr33dan/GPSaveConverter/issues/134)) |
 | Forza Horizon 4                   | 🟥 Not Compatible  | Profile copies files correctly, but game rejects save file |
 | Forza Horizon 5                   | 🟩 Compatible      | Only the base profile works, liveries and garages can be transfered but are rejected by the game on load. From v.0.4.13, copying to Xbox can ask **Create Xbox containers?** for each livery or tune the Xbox save lacks: answer No, or try a single one first |
 | High on Life                      | 🟩 Compatible      |       |
@@ -41,4 +47,4 @@ This is a list of games that have been tested. If it is not on this list it may 
 | The Riftbreakers                  | 🟩 Compatible      |       |
 | Tunic                             | 🟥 Not Compatible  | The Game Pass version keeps every save slot in one blob and the Steam version keeps one file per slot, so the files do not correspond ([#6](https://github.com/Fr33dan/GPSaveConverter/issues/6)) |
 | Two Point Hospital                | 🟩 Compatible      |       |
-| Wo Long: Fallen Dynasty           | 🟥 Not Compatible  | The files map one for one, but the game calls a copied save corrupt. A user describes patching the start of the file by hand with a hex editor ([#45](https://github.com/Fr33dan/GPSaveConverter/issues/45), [#118](https://github.com/Fr33dan/GPSaveConverter/issues/118)) |
+| Wo Long: Fallen Dynasty           | 🟨 With extra steps | The files map one for one, but the game calls a copied save corrupt until the start of the file is patched by hand with a hex editor. A user describes the steps, after which their progress and items were back; DLC owned on only one side causes an error ([#45](https://github.com/Fr33dan/GPSaveConverter/issues/45), [#118](https://github.com/Fr33dan/GPSaveConverter/issues/118)) |
