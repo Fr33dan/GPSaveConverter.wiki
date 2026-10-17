@@ -20,6 +20,8 @@ This is a list of games that have been tested, or have a translation waiting to 
 | 🟥 Not Compatible | The files land in the right place and the game rejects them, and nobody has found a way round it. |
 | 🟦 Being tested | A translation for the game is in the tool, waiting for someone to confirm that the game accepts the save. To try it with v.0.4.13 or later, choose **File ▸ Preferences**, tick **Use translations being tested**, and press **Save**. Please say how it went in the linked issue. |
 
+From v.0.4.16 the tool warns about most of the 🟥 and 🟨 games below. The warning comes up when you select the game, and again before you copy files in the direction it is about. Games whose package name nobody has posted yet get no warning.
+
 | Game Title                        | Compatibility       | Notes |
 | --------------------------------- | ------------------- | ----- |
 | A Plague Tale: Requiem            | 🟥 Not Compatible  | Files transfer correctly, but the game reports them as corrupt ([#166](https://github.com/Fr33dan/GPSaveConverter/pull/166), [#24](https://github.com/Fr33dan/GPSaveConverter/issues/24)) |
@@ -48,7 +50,7 @@ This is a list of games that have been tested, or have a translation waiting to 
 | High on Life                      | 🟩 Compatible      |       |
 | Hogwarts Legacy                   | 🟩 Compatible      | Copy the `HL-…` saves together with `SaveGameList`. One user found that the save shown on the main menu did not load and another one did. The translation is built into the tool ([#147](https://github.com/Fr33dan/GPSaveConverter/issues/147), [#152](https://github.com/Fr33dan/GPSaveConverter/issues/152)) |
 | Kunitsu-Gami: Path of the Goddess | 🟥 Not Compatible  | Game Pass to Steam: the files land under the right names, and the Steam version reports "Failed to load system saved data" ([#156](https://github.com/Fr33dan/GPSaveConverter/issues/156)) |
-| LEGO Star Wars: The Skywalker Saga | 🟩 Compatible     | Steam to Game Pass: a user reports a 100% save carried over. The Steam version names its folders and files in capitals and the Xbox save in small letters, so versions up to v.0.4.14 need the Steam ones renamed to small letters first, and should not be let create containers for this game ([#52](https://github.com/Fr33dan/GPSaveConverter/issues/52)) |
+| LEGO Star Wars: The Skywalker Saga | 🟩 Compatible     | Steam to Game Pass: a user reports a 100% save carried over. The Steam version names its folders and files in capitals and the Xbox save in small letters. From v.0.4.15 the tool matches them as they are. Older versions need the Steam ones renamed to small letters first, and should not be let create containers for this game ([#52](https://github.com/Fr33dan/GPSaveConverter/issues/52), [#27](https://github.com/Fr33dan/GPSaveConverter/issues/27)) |
 | Life is Strange: True Colors      | 🟩 Compatible      |       |
 | Like a Dragon: Infinite Wealth    | 🟦 Being tested    | [#145](https://github.com/Fr33dan/GPSaveConverter/issues/145) |
 | Lords of the Fallen (2023)        | 🟦 Being tested    | One user reports that saves copied by hand under the matching names were called corrupt ([#98](https://github.com/Fr33dan/GPSaveConverter/issues/98)) |
