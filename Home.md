@@ -52,8 +52,9 @@ Versions up to v.0.4.12 refuse such a file. With those, the Xbox version has to 
 
 You can tell at step 4 above: no file you click finds a partner on the other side.
 
-- **Write one.** [[File Translations]] explains how they work, with two worked examples. There is also a [video](https://youtu.be/EdCjEr4-jfc).
-- **Ask for one.** Select the game, choose **File ▸ Copy Save File Table(s)**, and paste the result into a [new issue](https://github.com/Fr33dan/GPSaveConverter/issues/new). That table holds what is needed to write a translation: the game's package name, the files on both sides, and the save folder. Look through the [existing issues](https://github.com/Fr33dan/GPSaveConverter/issues) first, in case someone has asked for your game already.
+- **Let the tool work one out.** From v.0.4.17, **File ▸ Suggest a Translation** looks for one in the names of the files on both sides, and shows which files it would pair before it adds anything.
+- **Write one.** From v.0.4.17, **Edit...** in **View ▸ Show File Translations** takes one in plain words, such as `SaveSlot{number}` on Xbox and `saveFile{number}.sav` on your PC, and lists the files it pairs as you type. [[File Translations]] explains it, and the patterns underneath, with two worked examples. There is also a [video](https://youtu.be/EdCjEr4-jfc).
+- **Ask for one.** From v.0.4.17, **File ▸ Request a Translation** opens a request on GitHub with everything filled in. With an older version, select the game, choose **File ▸ Copy Save File Table(s)**, and paste the result into a [new issue](https://github.com/Fr33dan/GPSaveConverter/issues/new). That table holds what is needed to write a translation: the game's package name, the files on both sides, and the save folder. Look through the [existing issues](https://github.com/Fr33dan/GPSaveConverter/issues) first, in case someone has asked for your game already.
 
 A translation that was asked for is offered for testing first, because nobody maintaining this tool owns most of these games. If you are asked to try one:
 

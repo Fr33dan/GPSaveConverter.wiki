@@ -2,7 +2,36 @@ Save files within the Xbox ecosystem have a different organizational structure t
 
 A game may have any number of file translations associated with it and some files may not have a translation available.
 
-A basic understanding of Regular Expressions (Regex) is required to configure file translations.
+From v.0.4.17, most translations can be made without knowing regular expressions (Regex): see **Without patterns** below. Earlier versions, and some games, need the patterns described in the rest of this page.
+
+# Without patterns (v.0.4.17 and later)
+
+Select the game and your Xbox profile first, so that both file lists are filled in. Then:
+
+- **File ▸ Suggest a Translation** works one out from the names of the files on both sides, when they match up. It knows four kinds: the same name everywhere, one container holding a blob for each file, a container for each file, and a folder for each container. It shows which files it would pair before it adds anything.
+- **Edit...**, under the list in **View ▸ Show File Translations**, shows a translation in plain words. A double-click on a translation does the same. To start a new one, click **+** and then **Edit...**. Write each name as it is, and put a placeholder where it changes from file to file:
+
+  | Placeholder | Stands for |
+  | --- | --- |
+  | `{number}` | a number, such as a slot number |
+  | `{name}` | any name, without folders |
+  | `{profile}` | your Xbox profile's ID |
+
+  A placeholder used on both sides carries its value across. As you type, the window lists the files the translation pairs, and the ones it would create on the other side. A translation from the game library may show placeholders of its own, such as `{FileSlot}`. They work as they always did.
+- **File ▸ Request a Translation** opens a request on GitHub with the game and both file lists filled in, for when neither of the above finds one.
+
+Example 2 below, written this way, is four names:
+
+| Field | Name |
+| --- | --- |
+| Container name | `SaveGame` |
+| Second container name | (empty) |
+| Blob name | `SaveSlot{name}` |
+| File name | `saveFile{name}.sav` |
+
+`{name}` takes `0`, `1` and `0_bkup1` alike, so the backup slots are covered too, and the settings files are left alone.
+
+To write a translation for a save that is not on your PC, such as one someone sent you, open it with **File ▸ Open Xbox Save Folder**.
 
 # Xbox Structure overview
 
