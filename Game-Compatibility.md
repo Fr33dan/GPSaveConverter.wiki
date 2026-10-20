@@ -59,6 +59,7 @@ From v.0.4.16 the tool warns about most of the 🟥 and 🟨 games below. The wa
 | Marvel's Guardians of the Galaxy  | 🟩 Compatible      |       |
 | Monster Hunter Rise               | 🟥 Not Compatible  | The files land under the right names, and the game hangs on loading or treats the save as corrupt ([#34](https://github.com/Fr33dan/GPSaveConverter/issues/34)) |
 | Mount & Blade II: Bannerlord      | 🟦 Being tested    | Written from the file tables posted in [#44](https://github.com/Fr33dan/GPSaveConverter/issues/44) |
+| One Piece: Pirate Warriors 4      | 🟦 Being tested    | Steam to Game Pass, written from the file tables posted in [#267](https://github.com/Fr33dan/GPSaveConverter/issues/267). It replaces slots the Xbox save already has; a slot the Game Pass version has never saved in needs one save there first, because its container's second name is not understood yet |
 | Ori and the Blind Forest          | 🟩 Compatible      |       |
 | Persona 3 Portable                | 🟩 Compatible      | Copy each `.BIN` file together with its `.BINslot` file ([#48](https://github.com/Fr33dan/GPSaveConverter/issues/48)). A translation that covers both is being tested ([#168](https://github.com/Fr33dan/GPSaveConverter/issues/168)) |
 | Persona 3 Reload                  | 🟥 Not Compatible  | Steam saves copied to Game Pass show up as empty slots ([#165](https://github.com/Fr33dan/GPSaveConverter/issues/165)) |
