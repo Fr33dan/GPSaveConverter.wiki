@@ -61,6 +61,7 @@ From v.0.4.16 the tool warns about most of the 🟥 and 🟨 games below. The wa
 | LEGO Star Wars: The Skywalker Saga | 🟩 Compatible     | Steam to Game Pass: a user reports a 100% save carried over. The Steam version names its folders and files in capitals and the Xbox save in small letters. From v.0.4.15 the tool matches them as they are. Older versions need the Steam ones renamed to small letters first, and should not be let create containers for this game ([#52](https://github.com/Fr33dan/GPSaveConverter/issues/52), [#27](https://github.com/Fr33dan/GPSaveConverter/issues/27)) |
 | Life is Strange: True Colors      | 🟩 Compatible      |       |
 | Like a Dragon: Infinite Wealth    | 🟦 Being tested    | [#145](https://github.com/Fr33dan/GPSaveConverter/issues/145) |
+| Like a Dragon: Pirate Yakuza in Hawaii | 🟦 Being tested | Game Pass to Steam, laid out like Infinite Wealth. The reporter got a black screen from an earlier copy made before this translation ([#326](https://github.com/Fr33dan/GPSaveConverter/issues/326)) |
 | Lords of the Fallen (2023)        | 🟦 Being tested    | One user reports that saves copied by hand under the matching names were called corrupt ([#98](https://github.com/Fr33dan/GPSaveConverter/issues/98)) |
 | Manor Lords                       | 🟦 Being tested    | Written from the file tables posted in [#87](https://github.com/Fr33dan/GPSaveConverter/issues/87) |
 | Marvel's Guardians of the Galaxy  | 🟩 Compatible      |       |
