@@ -44,7 +44,7 @@ On the Xbox side a file has to go into a container. From v.0.4.13, when the Xbox
 - **No** copies only the files that already have a place.
 - **Yes** creates the containers. The Xbox app uploads them the next time the game runs, and after that this tool cannot take them out of the cloud. Deleting that save in the game does.
 
-So far this has been tried with one game, DOOM Eternal, where it worked. If it is new for your game, create one container first and see whether the game accepts it. Please [say how it went](https://github.com/Fr33dan/GPSaveConverter/issues), so that it can be noted on the [[Game Compatibility]] page.
+So far it has worked with two games, DOOM Eternal and Banishers: Ghosts of New Eden. If it is new for your game, create one container first and see whether the game accepts it. Please [say how it went](https://github.com/Fr33dan/GPSaveConverter/issues), so that it can be noted on the [[Game Compatibility]] page.
 
 Versions up to v.0.4.12 refuse such a file. With those, the Xbox version has to save in that slot first.
 
